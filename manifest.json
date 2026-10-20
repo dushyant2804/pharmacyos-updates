@@ -1,16 +1,17 @@
 {
   "latest_version": "0.1.0",
-  "latest_build": "20261020084137-b146978",
+  "latest_build": "20261020123658-97bcdde",
   "channel": "stable",
   "mandatory": false,
   "update_size_bytes": 52428800,
   "download_url": "https://github.com/dushyant2804/PHARMACY-PRO-01-FRONTEND/releases/download/frontend-latest/pharmacyos-frontend-dist.zip",
   "release_date": "2026-06-30",
   "whats_new": [
-    "Add purchase line discount percentage"
+    "Merge pull request #152 from dushyant2804/fix/dashboard-reports-2026-10",
+    "Fix Sales Report crash, reduce loading, redesign dashboard"
   ],
-  "published_at": "2026-10-20T08:41:37Z",
+  "published_at": "2026-10-20T12:36:58Z",
   "frontend_artifact_url": "https://github.com/dushyant2804/PHARMACY-PRO-01-FRONTEND/releases/download/frontend-latest/pharmacyos-frontend-dist.zip",
   "artifact_url": "https://github.com/dushyant2804/PHARMACY-PRO-01-FRONTEND/releases/download/frontend-latest/pharmacyos-frontend-dist.zip",
-  "release_notes": "Add purchase line discount percentage"
+  "release_notes": "Merge pull request #152 from dushyant2804/fix/dashboard-reports-2026-10\n\nFix Sales Report crash, reduce loading, redesign dashboard"
 }
