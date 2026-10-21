@@ -1,17 +1,17 @@
 {
   "latest_version": "0.1.0",
-  "latest_build": "20261020123658-97bcdde",
+  "latest_build": "20261021100555-0645062",
   "channel": "stable",
   "mandatory": false,
   "update_size_bytes": 52428800,
   "download_url": "https://github.com/dushyant2804/PHARMACY-PRO-01-FRONTEND/releases/download/frontend-latest/pharmacyos-frontend-dist.zip",
   "release_date": "2026-06-30",
   "whats_new": [
-    "Merge pull request #152 from dushyant2804/fix/dashboard-reports-2026-10",
-    "Fix Sales Report crash, reduce loading, redesign dashboard"
+    "Merge pull request #153 from dushyant2804/feature/register-collection-dashboard-homepage",
+    "Add PharmacyOS home, Register collection, and financial dashboard"
   ],
-  "published_at": "2026-10-20T12:36:58Z",
+  "published_at": "2026-10-21T10:05:55Z",
   "frontend_artifact_url": "https://github.com/dushyant2804/PHARMACY-PRO-01-FRONTEND/releases/download/frontend-latest/pharmacyos-frontend-dist.zip",
   "artifact_url": "https://github.com/dushyant2804/PHARMACY-PRO-01-FRONTEND/releases/download/frontend-latest/pharmacyos-frontend-dist.zip",
-  "release_notes": "Merge pull request #152 from dushyant2804/fix/dashboard-reports-2026-10\n\nFix Sales Report crash, reduce loading, redesign dashboard"
+  "release_notes": "Merge pull request #153 from dushyant2804/feature/register-collection-dashboard-homepage\n\nAdd PharmacyOS home, Register collection, and financial dashboard"
 }
