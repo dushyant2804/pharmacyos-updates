@@ -1,17 +1,17 @@
 {
   "latest_version": "0.1.0",
-  "latest_build": "20261021100555-0645062",
+  "latest_build": "20261128092039-625dbf4",
   "channel": "stable",
   "mandatory": false,
   "update_size_bytes": 52428800,
   "download_url": "https://github.com/dushyant2804/PHARMACY-PRO-01-FRONTEND/releases/download/frontend-latest/pharmacyos-frontend-dist.zip",
   "release_date": "2026-06-30",
   "whats_new": [
-    "Merge pull request #153 from dushyant2804/feature/register-collection-dashboard-homepage",
-    "Add PharmacyOS home, Register collection, and financial dashboard"
+    "Merge pull request #154 from dushyant2804/feature/purchase-returns-quantity-only",
+    "Remove purchase return valuation and enter credit manually in PO"
   ],
-  "published_at": "2026-10-21T10:05:55Z",
+  "published_at": "2026-11-28T09:20:39Z",
   "frontend_artifact_url": "https://github.com/dushyant2804/PHARMACY-PRO-01-FRONTEND/releases/download/frontend-latest/pharmacyos-frontend-dist.zip",
   "artifact_url": "https://github.com/dushyant2804/PHARMACY-PRO-01-FRONTEND/releases/download/frontend-latest/pharmacyos-frontend-dist.zip",
-  "release_notes": "Merge pull request #153 from dushyant2804/feature/register-collection-dashboard-homepage\n\nAdd PharmacyOS home, Register collection, and financial dashboard"
+  "release_notes": "Merge pull request #154 from dushyant2804/feature/purchase-returns-quantity-only\n\nRemove purchase return valuation and enter credit manually in PO"
 }
