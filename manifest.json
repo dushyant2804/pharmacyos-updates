@@ -1,17 +1,17 @@
 {
   "latest_version": "0.1.0",
-  "latest_build": "20261128092039-625dbf4",
+  "latest_build": "20261201062306-4c3ba34",
   "channel": "stable",
   "mandatory": false,
   "update_size_bytes": 52428800,
   "download_url": "https://github.com/dushyant2804/PHARMACY-PRO-01-FRONTEND/releases/download/frontend-latest/pharmacyos-frontend-dist.zip",
   "release_date": "2026-06-30",
   "whats_new": [
-    "Merge pull request #154 from dushyant2804/feature/purchase-returns-quantity-only",
-    "Remove purchase return valuation and enter credit manually in PO"
+    "Merge pull request #155 from dushyant2804/fix/po-gst-after-return-credit",
+    "Fix PO GST after purchase return credit"
   ],
-  "published_at": "2026-11-28T09:20:39Z",
+  "published_at": "2026-12-01T06:23:06Z",
   "frontend_artifact_url": "https://github.com/dushyant2804/PHARMACY-PRO-01-FRONTEND/releases/download/frontend-latest/pharmacyos-frontend-dist.zip",
   "artifact_url": "https://github.com/dushyant2804/PHARMACY-PRO-01-FRONTEND/releases/download/frontend-latest/pharmacyos-frontend-dist.zip",
-  "release_notes": "Merge pull request #154 from dushyant2804/feature/purchase-returns-quantity-only\n\nRemove purchase return valuation and enter credit manually in PO"
+  "release_notes": "Merge pull request #155 from dushyant2804/fix/po-gst-after-return-credit\n\nFix PO GST after purchase return credit"
 }
