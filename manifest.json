@@ -1,17 +1,17 @@
 {
   "latest_version": "0.1.0",
-  "latest_build": "20261201074349-c603a17",
+  "latest_build": "20261201082321-f52e832",
   "channel": "stable",
   "mandatory": false,
   "update_size_bytes": 52428800,
   "download_url": "https://github.com/dushyant2804/PHARMACY-PRO-01-FRONTEND/releases/download/frontend-latest/pharmacyos-frontend-dist.zip",
   "release_date": "2026-06-30",
   "whats_new": [
-    "Merge pull request #157 from dushyant2804/revert-156-fix/po-list-return-credit-gst",
-    "Revert \"Fix PO listing total after return credit GST adjustment\""
+    "Merge pull request #158 from dushyant2804/fix/po-listing-gst-final",
+    "Correct PO listing total after return credit GST"
   ],
-  "published_at": "2026-12-01T07:43:49Z",
+  "published_at": "2026-12-01T08:23:21Z",
   "frontend_artifact_url": "https://github.com/dushyant2804/PHARMACY-PRO-01-FRONTEND/releases/download/frontend-latest/pharmacyos-frontend-dist.zip",
   "artifact_url": "https://github.com/dushyant2804/PHARMACY-PRO-01-FRONTEND/releases/download/frontend-latest/pharmacyos-frontend-dist.zip",
-  "release_notes": "Merge pull request #157 from dushyant2804/revert-156-fix/po-list-return-credit-gst\n\nRevert \"Fix PO listing total after return credit GST adjustment\""
+  "release_notes": "Merge pull request #158 from dushyant2804/fix/po-listing-gst-final\n\nCorrect PO listing total after return credit GST"
 }
